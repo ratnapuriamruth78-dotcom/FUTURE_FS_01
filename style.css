@@ -1,0 +1,395 @@
+
+/* =========================
+   1. GLOBAL SETTINGS
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0f172a;
+  color: #f1f5f9;
+  line-height: 1.6;
+}
+
+/* =========================
+   2. NAVIGATION BAR
+========================= */
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #111827;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #1e293b;
+}
+
+nav h2 {
+  color: #38bdf8;
+  font-size: 26px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+nav ul li a {
+  color: #f1f5f9;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #38bdf8;
+}
+
+/* =========================
+   3. GENERAL SECTIONS
+========================= */
+
+section {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 2.2rem;
+  color: #38bdf8;
+  margin-bottom: 25px;
+}
+
+section p {
+  color: #cbd5e1;
+  font-size: 17px;
+}
+
+/* =========================
+   4. HOME SECTION
+========================= */
+
+#home {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background:
+    radial-gradient(
+      circle at top right,
+      #1e3a8a 0%,
+      #0f172a 45%
+    );
+}
+
+#home h1 {
+  font-size: 3.5rem;
+  color: #38bdf8;
+}
+
+#home h3 {
+  font-size: 1.6rem;
+  color: #e2e8f0;
+}
+
+#home p {
+  max-width: 650px;
+  font-size: 18px;
+  color: #cbd5e1;
+}
+
+/* Home button/link */
+
+#home a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 14px 28px;
+  background: #38bdf8;
+  color: #0f172a;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#home a:hover {
+  background: #0ea5e9;
+  transform: translateY(-3px);
+}
+
+/* =========================
+   5. ABOUT SECTION
+========================= */
+
+#about {
+  background: #111827;
+}
+
+#about p {
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.9;
+}
+
+/* =========================
+   6. SKILLS SECTION
+========================= */
+
+#skills {
+  background: #0f172a;
+}
+
+#skills p {
+  max-width: 800px;
+  margin: auto;
+  line-height: 2;
+  word-spacing: 5px;
+}
+
+/* =========================
+   7. PROJECTS SECTION
+========================= */
+
+#projects {
+  background: #111827;
+}
+
+.project {
+  background: #1e293b;
+  padding: 30px;
+  margin: 25px auto;
+  border-radius: 15px;
+  max-width: 700px;
+  border: 1px solid #334155;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(56, 189, 248, 0.15);
+}
+
+.project h3 {
+  color: #38bdf8;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+
+.project p {
+  margin-bottom: 10px;
+}
+
+/* =========================
+   8. EDUCATION SECTION
+========================= */
+
+#education {
+  background: #0f172a;
+}
+
+#education p {
+  margin: 12px auto;
+}
+
+/* =========================
+   9. CONTACT SECTION
+========================= */
+
+#contact {
+  background: #111827;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 550px;
+  margin: 30px auto 0;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 15px;
+  background: #1e293b;
+  color: white;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #38bdf8;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #94a3b8;
+}
+
+textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+/* Contact button */
+
+button {
+  padding: 15px;
+  background: #38bdf8;
+  color: #0f172a;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0ea5e9;
+  transform: translateY(-2px);
+}
+
+/* Contact success message */
+
+#formMessage {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+/* =========================
+   10. FOOTER
+========================= */
+
+footer {
+  background: #020617;
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid #1e293b;
+}
+
+footer p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* =========================
+   11. PROFILE IMAGE
+   (If you add one)
+========================= */
+
+.profile-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #38bdf8;
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.2);
+}
+
+/* =========================
+   12. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 700px) {
+
+  nav {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px 5%;
+  }
+
+  nav h2 {
+    text-align: center;
+  }
+
+  nav ul {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  nav ul li a {
+    font-size: 14px;
+  }
+
+  section {
+    padding: 60px 6%;
+  }
+
+  section h2 {
+    font-size: 1.8rem;
+  }
+
+  #home {
+    min-height: 75vh;
+  }
+
+  #home h1 {
+    font-size: 2.3rem;
+  }
+
+  #home h3 {
+    font-size: 1.3rem;
+  }
+
+  #home p {
+    font-size: 16px;
+  }
+
+  .project {
+    padding: 22px;
+  }
+
+  .project h3 {
+    font-size: 1.2rem;
+  }
+
+  form {
+    width: 100%;
+  }
+}
+
+/* =========================
+   13. SMALL MOBILE DEVICES
+========================= */
+
+@media (max-width: 400px) {
+
+  #home h1 {
+    font-size: 1.9rem;
+  }
+
+  nav ul {
+    gap: 10px;
+  }
+
+  nav ul li a {
+    font-size: 12px;
+  }
+
+  section h2 {
+    font-size: 1.5rem;
+  }
+}
